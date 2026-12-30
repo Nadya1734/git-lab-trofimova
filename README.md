@@ -19,3 +19,5 @@
 - [Курс 2](certificates/course-2.png) - Система контроля версий. Git/GitLab
 
 ## GitHub Pages
+
+Строка из ветки main
