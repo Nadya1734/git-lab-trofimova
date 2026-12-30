@@ -15,5 +15,7 @@
 - `docs/` - страница проекта для GitHub Pages
 
 ## Пройденный курсы
+- [Курс 1](certificates/course-1.pdf) - Основы Git и GitHub
+- [Курс 2](certificates/course-2.png) - Система контроля версий. Git/GitLab
 
 ## GitHub Pages
