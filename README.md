@@ -19,6 +19,8 @@
 - [Курс 2](certificates/course-2.png) - Система контроля версий. Git/GitLab
 
 ## GitHub Pages
+[Страница проекта]
+(https://nadya1734.github.io/git-lab-trofimova/)
 
 
 Строка из ветки main
